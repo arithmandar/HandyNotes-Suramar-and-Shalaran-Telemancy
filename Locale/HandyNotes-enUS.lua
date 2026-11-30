@@ -1,4 +1,7 @@
-﻿local AceLocale = LibStub:GetLibrary("AceLocale-3.0");
+﻿-----------------------------------------------------------------------
+-- Locale for HandyNotes_SuramarShalAranTelemancy addon (English)
+-----------------------------------------------------------------------
+local AceLocale = LibStub:GetLibrary("AceLocale-3.0");
 local L = AceLocale:NewLocale("HandyNotes_SuramarShalAranTelemancy", "enUS", true, true);
 
 if L then

@@ -1,9 +1,7 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Handler for HandyNotes_SuramarShalAranTelemancy addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
--- Libraries
 local next, pairs, select = next, pairs, select
 local C_Spell = _G.C_Spell
 local GetSpellInfo = C_Spell.GetSpellInfo
@@ -16,9 +14,6 @@ local GameTooltip, UnitClass, UnitRace = _G.GameTooltip, _G.UnitClass, _G.UnitRa
 
 local WorldMapTooltip = GameTooltip
 
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
 local FOLDER_NAME, private = ...
 
 local LibStub = _G.LibStub

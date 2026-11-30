@@ -1,4 +1,7 @@
-﻿local L = LibStub("AceLocale-3.0"):NewLocale("HandyNotes_SuramarShalAranTelemancy", "esMX", false)
+﻿-----------------------------------------------------------------------
+-- Locale for HandyNotes_SuramarShalAranTelemancy addon (Mexican Spanish)
+-----------------------------------------------------------------------
+local L = LibStub("AceLocale-3.0"):NewLocale("HandyNotes_SuramarShalAranTelemancy", "esMX", false)
 
 if not L then return end
 
